@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8">
+    <title>Calculator</title>
+  </head>
+  <body>
+    <input id="num1" placeholder="First number">
+
+    <div id="operator_btns">
+      <button onclick="op='+'">+</button>
+      <button onclick="op='-'">-</button>
+      <button onclick="op='*'">×</button>
+      <button onclick="op='/'">÷</button>
+    </div>
+
+    <input id="num2" placeholder="Second number">
+    <button onclick="results()">count</button>
+
+    <p id="result"></p>
+
+    <script>
+      let op; 
+
+      function results() {
+        let num1 = Number(document.getElementById("num1").value);
+        let num2 = Number(document.getElementById("num2").value);
+        let result;
+
+        if (op === '+') {
+          result = num1 + num2;
+        } else if (op === '-') {
+          result = num1 - num2;
+        } else if (op === '*') {
+          result = num1 * num2;
+        } else if (op === '/') {
+          result = num1 / num2;
+        } else {
+          result = "Error.";
+        }
+
+        document.getElementById("result").textContent = result;
+      }
+    </script>
+  </body>
+</html>

@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style4.css">
+    </head>
+    <body>
+        <div id="box"></div>
+        <script>
+            const box_test = document.getElementById("box")
+            box_test.addEventListener("mouseover", () =>{ 
+                box_test.style.backgroundColor = "purple";
+            });
+            box_test.addEventListener("mouseout", () => { 
+                box_test.style.backgroundColor = "";
+            })
+        </script>
+    </body>
+</html>

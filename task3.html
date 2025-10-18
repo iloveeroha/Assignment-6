@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style2.css">
+    </head>
+    <body>
+        <div id="container">
+            <p id="text">Hello, World!</p>
+            <button id="myButtonColor" onclick="changeFontSize()">fontsize :3</button>
+            <button id="myButton" onclick="changeBackground()">background :3</button>
+        </div>
+        <script>
+            function changeBackground(){
+                document.getElementById("container").style.backgroundColor= "grey";
+            }
+            function changeFontSize() {
+                document.getElementById("text").style.fontSize = "30px";
+            }
+        </script>
+    </body>
+</html>

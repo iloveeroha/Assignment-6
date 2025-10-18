@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style3.css">
+    </head>
+    <body>
+        <ul id="list"></ul>
+        <button id="myButton_add" onclick="AddItem()">Add Item</button>
+        <button id="myButton_remove" onclick="RemoveItem()">Remove Item</button>
+    <script>
+        
+      function AddItem() {
+        let newItem = document.createElement("li");
+        newItem.textContent = "New item";
+        document.getElementById("list").appendChild(newItem);
+      }
+
+      function RemoveItem() {
+        let list = document.getElementById("list");
+        if (list.lastChild) {
+          list.removeChild(list.lastChild);
+        }
+      }
+        </script>
+    </body>
+</html>

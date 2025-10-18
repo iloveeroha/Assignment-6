@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <link rel="stylesheet" href="style5.css">
+    </head>
+    <body>
+        <input id="myInput" placeholder="Click bro"><br><br>
+        <p id="real_Time"></p>
+        <script>
+            const input = document.getElementById("myInput");
+            const time = document.getElementById("real_Time");
+
+            input.addEventListener("keyup", timeKey)
+
+            function timeKey(){
+                time.textContent = input.value;
+            };
+        </script>
+    </body>
+</html>
